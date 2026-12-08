@@ -69,13 +69,13 @@ Reports: <a href="papers/rss-2023-lab3-wall-following-report.pdf">Wall following
 
 ## News
 
+- **[May '25]** Inducted into MIT Eta Kappa Nu (HKN), the EECS honor society.
 - **[Mar '25]** Awarded the Jack Kent Cooke Graduate Scholarship (up to $150,000 for graduate study).
 - **[Feb '25]** Graduated from MIT with an S.B. in EECS.
 - **[Feb '25]** Tangible accepted to the Y Combinator Spring 2025 batch (declined).
 - **[Jan '25]** Tangible selected for Founders, Inc. Cold Start: 1 of 4 teams funded from hundreds of applicants.
 - **[Dec '24]** Co-founded Tangible Robots.
 - **[Sep '24]** Hispanic Scholarship Fund STEM Summit Scholar.
-- **[May '24]** Inducted into MIT Eta Kappa Nu (HKN), the EECS honor society.
 - **[May '22]** Won the Autonomous Complexity Prize in MIT 2.S007.
 - **[May '20]** Named a Gates Scholar, Jack Kent Cooke College Scholar and QuestBridge College Match Scholar.
 
